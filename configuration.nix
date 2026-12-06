@@ -6,6 +6,7 @@
     ./dev.nix                    # editors, languages, CLI tools
     ./windows-vm.nix             # libvirt/QEMU host for the S32DS Windows VM
     ./bench-lan.nix              # eno1 static IP, dnsmasq DHCP/DNS, chrony for canpi
+    ./k3s.nix                    # k3s server, bench image registry, Flux CLI
   ];
 
   # ---------------------------------------------------------------- boot
